@@ -1,0 +1,19 @@
+### todos
+- setup git
+- framework
+  - composer require rosengate/exedra
+- set up database
+- providers
+  - db providers
+  - console provider
+  - controller provider
+- set up schema
+  - use illuminate/database. refer my bajet project.
+- design routing
+- controllers
+- middlewares
+  - merge params from parsed body or query string params
+  - set up response
+  - set up exception handling
+- set up env
+- set up server
