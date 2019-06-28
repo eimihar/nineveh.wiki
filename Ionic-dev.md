@@ -1,1 +1,5 @@
+# performance
 excluding everything www so phpstorm run faster. including app/platforms
+
+# auth guard
+https://stackoverflow.com/questions/55181141/ionic-4-delete-page-from-history-android/56804545#56804545
