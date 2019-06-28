@@ -1,1 +1,1 @@
-excluding everything www so phpstorm run faster. or just exclude app/platforms
+excluding everything www so phpstorm run faster. including app/platforms
