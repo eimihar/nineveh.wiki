@@ -1,5 +1,7 @@
 # android set up
 https://ionicframework.com/docs/installation/android
+https://stackoverflow.com/questions/37505709/how-do-i-download-the-android-sdk-without-downloading-android-studio
+https://stackoverflow.com/questions/13931110/how-to-determine-the-version-of-android-sdk-installed-in-computer
 
 # performance
 excluding everything www so phpstorm run faster. including app/platforms
