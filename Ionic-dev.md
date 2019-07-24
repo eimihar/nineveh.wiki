@@ -1,3 +1,6 @@
+# android set up
+https://ionicframework.com/docs/installation/android
+
 # performance
 excluding everything www so phpstorm run faster. including app/platforms
 
