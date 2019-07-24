@@ -9,6 +9,7 @@ https://developer.android.com/studio/releases/platform-tools
 sdkmanager "platforms;android-28"
 sdkmanager "platform-tools"
 sdkmanager "build-tools;28.0.3"
+npm -i g cordova
 ```
 
 # performance
