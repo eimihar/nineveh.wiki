@@ -4,6 +4,13 @@ https://stackoverflow.com/questions/37505709/how-do-i-download-the-android-sdk-w
 https://stackoverflow.com/questions/13931110/how-to-determine-the-version-of-android-sdk-installed-in-computer
 https://developer.android.com/studio/releases/platform-tools
 
+### here's an easy one
+```
+sdkmanager "platforms;android-28"
+sdkmanager "platform-tools"
+sdkmanager "build-tools;28.0.3"
+```
+
 # performance
 excluding everything www so phpstorm run faster. including app/platforms
 
