@@ -9,3 +9,8 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-
 
 ##### etc
 https://certbot.eff.org/lets-encrypt/centosrhel7-nginx
+
+### renew
+```
+certbot renew
+```
